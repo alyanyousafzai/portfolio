@@ -1,0 +1,17 @@
+[data-theme="light"] { color-scheme: light; }
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #202522;
+  --surface: #173d32;
+  --surface-strong: #2b3430;
+  --text: #f5f3ed;
+  --muted: #c2c7bf;
+  --green: #dcd4c5;
+  --olive: #aab39a;
+  --border: rgba(245, 243, 237, 0.16);
+  --shadow: 0 18px 50px rgba(0, 0, 0, 0.18);
+}
+[data-theme="dark"] .button { background: #dcd4c5; color: #202522; border-color: #dcd4c5; }
+[data-theme="dark"] .button.secondary { background: transparent; color: #f5f3ed; }
+[data-theme="dark"] .eyebrow { color: #b9c2ac; }
+[data-theme="dark"] .link-list a:hover { background: var(--surface); }
