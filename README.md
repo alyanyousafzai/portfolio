@@ -48,11 +48,11 @@ The previously used `alyan.kesug.com` domain is no longer the portfolio website.
 - `robots.txt` currently allows all crawlers to access the public site.
 - `CV.pdf` is the current CV.
 - Personal photographs, book covers, GURZANG photographs, and certificates are stored under `assets/images/`.
-- The contact form uses FormSubmit and sends to `alyan8418@gmail.com`. On the first submission, FormSubmit emails the recipient a confirmation link; click it (and check Spam if needed) to activate delivery.
+- The contact form uses FormSubmit. On the first submission, the recipient may need to confirm delivery using the link FormSubmit sends.
 
 ## Contact and privacy
 
-The public email link is `usafxie@gmail.com`; the form recipient is `alyan8418@gmail.com`. Form messages are submitted to FormSubmit, a third-party service, for delivery. Avoid submitting sensitive information. The website itself has no backend and does not store form submissions.
+Form messages are submitted to FormSubmit, a third-party service, for delivery. Avoid submitting sensitive information. The website itself has no backend and does not store form submissions.
 
 ## GURZANG links
 
