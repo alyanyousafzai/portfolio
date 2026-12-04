@@ -25,7 +25,7 @@ Open `index.html` directly in a browser. No build step or local server is requir
 5. Choose the `main` branch and `/ (root)` folder, then save.
 6. Wait for the deployment and open the generated Pages URL.
 
-GitHub Pages serves the generated `github.io` URL over HTTPS. The HTML uses relative asset paths and therefore works from a repository subpath as well as a custom domain. The standalone Projects page was removed; GURZANG, writing, technology, and community involvement remain described on their relevant pages.
+GitHub Pages serves the generated `github.io` URL over HTTPS. The HTML uses relative asset paths and therefore works from a repository subpath as well as a custom domain. The standalone Projects and GURZANG pages are no longer part of this portfolio; writing, technology, and community involvement remain described on their relevant pages.
 
 ## Custom domain
 
@@ -47,7 +47,7 @@ The previously used `alyan.kesug.com` domain is no longer the portfolio website.
 - Update theme behavior in `assets/js/theme.js`.
 - `robots.txt` currently allows all crawlers to access the public site.
 - `CV.pdf` is the current CV.
-- Personal photographs, book covers, GURZANG photographs, and certificates are stored under `assets/images/`.
+- Personal photographs, book covers, and certificates are stored under `assets/images/`.
 - The contact form uses FormSubmit. On the first submission, the recipient may need to confirm delivery using the link FormSubmit sends.
 
 ## Contact and privacy
@@ -56,4 +56,4 @@ Form messages are submitted to FormSubmit, a third-party service, for delivery. 
 
 ## GURZANG links
 
-GURZANG's social accounts are listed on the GURZANG page. Its separate GitHub repository has not yet been created, so no repository link is shown.
+The GURZANG navigation link opens `https://gurzang.alyanyousafzai.com`.
