@@ -37,7 +37,7 @@ GitHub Pages serves the generated `github.io` URL over HTTPS. The HTML uses rela
 
 GitHub Pages automatically provisions and manages the SSL/TLS certificate for the configured domain. A certificate cannot be issued until a domain is selected and its DNS is configured; do not commit certificate or private-key files to this static website.
 
-The previously used `alyan.kesug.com` domain is no longer the portfolio website. Once the final GitHub Pages or custom-domain URL is known, add canonical and absolute Open Graph URLs and a sitemap for that exact deployment. No stale canonical metadata or sitemap is included while the new site URL is unknown.
+The custom domain is `alyanyousafzai.com`, and the repository's `CNAME` file maps the site to that hostname. Canonical URLs and social metadata use the custom-domain HTTPS URLs.
 
 ## Updating the site
 
@@ -45,7 +45,9 @@ The previously used `alyan.kesug.com` domain is no longer the portfolio website.
 - Change shared styles in `assets/css/`.
 - Update the shared navigation and footer in each HTML file.
 - Update theme behavior in `assets/js/theme.js`.
-- `robots.txt` currently allows all crawlers to access the public site.
+- `robots.txt` allows public pages to search crawlers and explicitly excludes training crawlers (`GPTBot`, `ClaudeBot`, `Google-Extended`, and `CCBot`).
+- `sitemap.xml` lists the canonical public pages.
+- `llms.txt` provides a concise factual overview for AI systems; it does not guarantee indexing, ranking, or citation.
 - `CV.pdf` is the current CV.
 - Personal photographs, book covers, GURZANG photographs, and certificates are stored under `assets/images/`.
 - The contact form uses FormSubmit and sends to `alyan8418@gmail.com`; FormSubmit may require recipient confirmation after its first submission.
